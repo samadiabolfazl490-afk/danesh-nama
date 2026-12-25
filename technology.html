@@ -4,48 +4,91 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>فناوری | دانش‌نما</title>
+<title>اخبار فناوری | دانش‌نما</title>
 <style>
-body {
-  margin: 0;
-  font-family: Tahoma, sans-serif;
-  background: #f4f7fb;
-  color: #17243a;
-  line-height: 2;
-}
-header {
-  background: #102b50;
-  color: white;
-  padding: 25px 15px;
-  text-align: center;
-}
-main {
-  max-width: 850px;
-  margin: 30px auto;
-  padding: 20px;
-}
-article {
-  background: white;
-  padding: 20px;
-  margin: 15px 0;
-  border-radius: 12px;
-}
-a { color: #1765a8; }
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f3f6fa;color:#263548;line-height:2}
+header{background:#102b46;color:white;padding:22px 16px}
+.container{max-width:950px;margin:auto}
+.logo{font-size:28px;font-weight:bold}
+header p{margin:0;color:#c8d8e8}
+nav{background:#183d5e;padding:12px 16px}
+nav a{color:white;text-decoration:none;margin-left:14px;font-size:13px}
+main{max-width:950px;margin:auto;padding:25px 16px}
+h1{color:#102b46;font-size:26px}
+.intro{color:#69788a}
+.news-card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 3px 15px #0000000c;margin-top:25px}
+.news-card img{width:100%;display:block;max-height:350px;object-fit:cover}
+.news-content{padding:22px}
+.category{color:#17629a;background:#e6f1fa;padding:4px 12px;border-radius:20px;font-size:12px}
+.news-content h2{color:#102b46;font-size:21px;line-height:1.9}
+.meta{font-size:12px;color:#8793a1}
+.summary{color:#536174}
+.read-more{display:inline-block;background:#176fae;color:white;padding:8px 18px;border-radius:7px;text-decoration:none}
+footer{text-align:center;padding:25px;color:#788596;font-size:13px}
+@media(max-width:600px){h1{font-size:23px}.news-content{padding:17px}.news-content h2{font-size:19px}}
 </style>
 </head>
 <body>
+
 <header>
-  <h1>دانش‌نما</h1>
-  <p>رسانه علم و فناوری</p>
+<div class="container">
+<div class="logo">دانش‌نما</div>
+<p>نگاهی تازه به دنیای علم و فناوری</p>
+</div>
 </header>
+
+<nav>
+<div class="container">
+<a href="index.html">صفحه اصلی</a>
+<a href="technology.html">فناوری</a>
+<a href="ai.html">هوش مصنوعی</a>
+<a href="aerospace.html">هوافضا</a>
+<a href="astronomy.html">نجوم</a>
+<a href="digital.html">دیجیتال</a>
+<a href="science.html">علوم</a>
+</div>
+</nav>
+
 <main>
-  <h2>فناوری</h2>
-  <p>جدیدترین اخبار، نوآوری‌ها و دستاوردهای فناوری در جهان.</p>
-  <article>
-    <h3>به‌زودی در دانش‌نما</h3>
-    <p>اخبار و گزارش‌های معتبر فناوری در این بخش منتشر خواهند شد.</p>
-  </article>
-  <p><a href="index.html">بازگشت به صفحه اصلی دانش‌نما</a></p>
+<h1>اخبار فناوری</h1>
+<p class="intro">
+تازه‌ترین نوآوری‌ها، اختراعات و دستاوردهای فناوری در جهان.
+</p>
+
+<article class="news-card">
+<img
+src="https://placehold.co/900x500/102b46/ffffff?text=Laser+Camera+Technology"
+alt="فناوری دوربین لیزری">
+
+<div class="news-content">
+<span class="category">فناوری</span>
+
+<h2>
+دوربینی که می‌تواند با دیدن لرزش اشیا، صدا را بشنود!
+</h2>
+
+<div class="meta">
+۱۸ آذر ۱۴۰۵ | تحریریه دانش‌نما
+</div>
+
+<p class="summary">
+پژوهشگران فناوری جدیدی توسعه داده‌اند که با بررسی
+لرزش‌های بسیار کوچک اشیای اطراف و استفاده از پرتوهای
+لیزر، می‌تواند صدای محیط را بازسازی کند.
+</p>
+
+<a class="read-more" href="vibration-camera.html">
+مطالعه کامل خبر ←
+</a>
+</div>
+</article>
+
 </main>
+
+<footer>
+© دانش‌نما | رسانه علم و فناوری
+</footer>
+
 </body>
 </html>
