@@ -4,200 +4,74 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="دانش‌نما؛ رسانه اخبار علم، فناوری و هوش مصنوعی">
 <title>دانش‌نما | رسانه علم و فناوری</title>
-
 <style>
 *{box-sizing:border-box}
-body{
-  margin:0;
-  font-family:Tahoma,Arial,sans-serif;
-  background:#f3f6fb;
-  color:#17243a;
-  line-height:2;
-}
-header{
-  background:#102b50;
-  color:white;
-  text-align:center;
-  padding:30px 15px;
-}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f3f6fb;color:#17243a;line-height:2}
+header{background:#102b50;color:white;text-align:center;padding:30px 15px}
 header h1{font-size:32px;margin:0}
 header p{margin:5px 0;color:#d4e1ef}
-main{
-  max-width:950px;
-  margin:25px auto;
-  padding:15px;
-}
+main{max-width:950px;margin:25px auto;padding:15px}
 .intro{text-align:center;margin-bottom:30px}
-.intro h2{color:#102b50}
-.section-title{
-  color:#102b50;
-  border-right:4px solid #2878b9;
-  padding-right:12px;
-  margin:35px 0 18px;
-}
-.grid{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:15px;
-}
-.card{
-  display:block;
-  background:white;
-  padding:22px 12px;
-  border-radius:14px;
-  text-align:center;
-  text-decoration:none;
-  color:#17243a;
-  box-shadow:0 3px 12px #00000010;
-}
-.card:hover{background:#e8f1ff}
+.intro h2,.section-title{color:#102b50}
+.section-title{border-right:4px solid #2878b9;padding-right:12px;margin:35px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.card{display:block;background:white;padding:22px 12px;border-radius:14px;text-align:center;text-decoration:none;color:#17243a;box-shadow:0 3px 12px #00000010}
 .card h3{color:#1765a8;margin:5px 0}
 .card p{margin:0;font-size:13px}
-.news-card{
-  display:flex;
-  flex-direction:column;
-  background:white;
-  border-radius:14px;
-  overflow:hidden;
-  box-shadow:0 3px 15px #0000000c;
-}
-.news-card img{
-  width:100%;
-  max-height:300px;
-  object-fit:cover;
-}
+.news-card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 3px 15px #0000000c}
+.news-card img{width:100%;max-height:300px;object-fit:cover;display:block}
 .news-content{padding:20px}
-.category{
-  display:inline-block;
-  background:#e6f1fa;
-  color:#17629a;
-  padding:3px 12px;
-  border-radius:20px;
-  font-size:12px;
-}
-.news-content h3{
-  color:#102b50;
-  font-size:19px;
-  line-height:1.9;
-}
+.category{display:inline-block;background:#e6f1fa;color:#17629a;padding:3px 12px;border-radius:20px;font-size:12px}
+.news-content h3{color:#102b50;font-size:19px;line-height:1.9}
 .meta{color:#8793a1;font-size:12px}
 .summary{font-size:14px;color:#536174}
-.read-more{
-  display:inline-block;
-  background:#176fae;
-  color:white;
-  padding:7px 17px;
-  border-radius:7px;
-  text-decoration:none;
-  font-size:13px;
-}
-footer{
-  background:#102b50;
-  color:white;
-  text-align:center;
-  padding:20px;
-  margin-top:40px;
-}
-@media(max-width:420px){
-  .grid{gap:10px}
-  .card{padding:15px 8px}
-  .news-content{padding:15px}
-}
+.read-more{display:inline-block;background:#176fae;color:white;padding:7px 17px;border-radius:7px;text-decoration:none;font-size:13px}
+footer{background:#102b50;color:white;text-align:center;padding:20px;margin-top:40px}
+@media(max-width:420px){.grid{gap:10px}.card{padding:15px 8px}.news-content{padding:15px}}
 </style>
 </head>
-
 <body>
 
 <header>
-  <h1>دانش‌نما</h1>
-  <p>پنجره‌ای به دنیای علم، فناوری و آینده</p>
+<h1>دانش‌نما</h1>
+<p>پنجره‌ای به دنیای علم، فناوری و آینده</p>
 </header>
 
 <main>
+<section class="intro">
+<h2>به دنیای دانش خوش آمدید</h2>
+<p>تازه‌ترین موضوعات علمی، فناوری و اکتشافات جهان را در دانش‌نما دنبال کنید.</p>
+</section>
 
-  <section class="intro">
-    <h2>به دنیای دانش خوش آمدید</h2>
-    <p>
-      تازه‌ترین موضوعات علمی، فناوری و اکتشافات
-      جهان را در دانش‌نما دنبال کنید.
-    </p>
-  </section>
+<h2 class="section-title">دسته‌بندی مطالب</h2>
 
-  <h2 class="section-title">دسته‌بندی مطالب</h2>
+<section class="grid">
+<a class="card" href="technology.html"><h3>💻 فناوری</h3><p>نوآوری‌ها و فناوری‌های جدید جهان</p></a>
+<a class="card" href="ai.html"><h3>🤖 هوش مصنوعی</h3><p>اخبار و پیشرفت‌های هوش مصنوعی</p></a>
+<a class="card" href="aerospace.html"><h3>🚀 هوافضا</h3><p>هواپیماها، ماهواره‌ها و سفرهای فضایی</p></a>
+<a class="card" href="astronomy.html"><h3>🌌 نجوم و کیهان</h3><p>ستارگان، سیاره‌ها و کهکشان‌ها</p></a>
+<a class="card" href="digital.html"><h3>💻 کامپیوتر و دیجیتال</h3><p>سخت‌افزار، نرم‌افزار و دنیای دیجیتال</p></a>
+<a class="card" href="science.html"><h3>🔬 علوم و اکتشافات</h3><p>پژوهش‌ها و کشفیات علمی</p></a>
+</section>
 
-  <section class="grid">
+<h2 class="section-title">آخرین اخبار دانش‌نما</h2>
 
-    <a class="card" href="technology.html">
-      <h3>💻 فناوری</h3>
-      <p>نوآوری‌ها و فناوری‌های جدید جهان</p>
-    </a>
-
-    <a class="card" href="ai.html">
-      <h3>🤖 هوش مصنوعی</h3>
-      <p>اخبار و پیشرفت‌های هوش مصنوعی</p>
-    </a>
-
-    <a class="card" href="aerospace.html">
-      <h3>🚀 هوافضا</h3>
-      <p>هواپیماها، ماهواره‌ها و سفرهای فضایی</p>
-    </a>
-
-    <a class="card" href="astronomy.html">
-      <h3>🌌 نجوم و کیهان</h3>
-      <p>ستارگان، سیاره‌ها و کهکشان‌ها</p>
-    </a>
-
-    <a class="card" href="digital.html">
-      <h3>💻 کامپیوتر و دیجیتال</h3>
-      <p>سخت‌افزار، نرم‌افزار و دنیای دیجیتال</p>
-    </a>
-
-    <a class="card" href="science.html">
-      <h3>🔬 علوم و اکتشافات</h3>
-      <p>پژوهش‌ها و کشفیات علمی</p>
-    </a>
-
-  </section>
-
-  <h2 class="section-title">آخرین اخبار دانش‌نما</h2>
-
-  <article class="news-card">
-
-    <img
-      src="https://placehold.co/900x500/102b46/ffffff?text=AI+%26+Healthcare"
-      alt="هوش مصنوعی و سلامت"
-    >
-
-    <div class="news-content">
-
-      <span class="category">هوش مصنوعی</span>
-
-      <h3>
-        همکاری جهانی برای توسعه مسئولانه هوش مصنوعی در حوزه سلامت
-      </h3>
-
-      <div class="meta">
-        ۱۶ آذر ۱۴۰۵ | تحریریه دانش‌نما
-      </div>
-
-      <p class="summary">
-        همکاری بین‌المللی برای استفاده ایمن و مسئولانه
-        از هوش مصنوعی در نظام‌های سلامت و خدمات پزشکی.
-      </p>
-
-      <a class="read-more" href="ai-health-initiative.html">
-        مطالعه کامل خبر ←
-      </a>
-
-    </div>
-  </article>
+<article class="news-card">
+<img src="https://placehold.co/900x500/102b46/ffffff?text=AI+%26+Healthcare" alt="هوش مصنوعی و سلامت">
+<div class="news-content">
+<span class="category">هوش مصنوعی</span>
+<h3>همکاری جهانی برای توسعه مسئولانه هوش مصنوعی در حوزه سلامت</h3>
+<div class="meta">۱۶ آذر ۱۴۰۵ | تحریریه دانش‌نما</div>
+<p class="summary">همکاری بین‌المللی برای استفاده ایمن و مسئولانه از هوش مصنوعی در نظام‌های سلامت و خدمات پزشکی.</p>
+<a class="read-more" href="ai-health-initiative.html">مطالعه کامل خبر ←</a>
+</div>
+</article>
 
 </main>
 
 <footer>
-  <p>© دانش‌نما | رسانه علم و فناوری</p>
+<p>© دانش‌نما | رسانه علم و فناوری</p>
 </footer>
 
 </body>
