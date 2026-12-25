@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="دانش‌نما؛ رسانه هوشمند علم، فناوری و هوش مصنوعی">
+  <title>دانش‌نما | رسانه علم و فناوری</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f5f7fb;
+      color: #172033;
+      line-height: 1.9;
+    }
+
+    header {
+      background: #101d35;
+      color: white;
+      padding: 22px 6%;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #54c8ff;
+    }
+
+    .tagline {
+      font-size: 12px;
+      color: #b8c6d9;
+    }
+
+    nav {
+      background: #192b49;
+      padding: 12px 6%;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #54c8ff;
+    }
+
+    .hero {
+      margin: 30px auto;
+      width: 90%;
+      max-width: 1200px;
+      padding: 55px 30px;
+      border-radius: 18px;
+      background: linear-gradient(120deg,#102b52,#087da9);
+      color: white;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: #d7efff;
+      font-size: 15px;
+    }
+
+    .container {
+      max-width: 1200px;
+      width: 90%;
+      margin: 35px auto;
+    }
+
+    .section-title {
+      font-size: 22px;
+      margin-bottom: 20px;
+      border-right: 4px solid #0788bc;
+      padding-right: 12px;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(145px,1fr));
+      gap: 15px;
+    }
+
+    .category {
+      background: white;
+      padding: 22px 10px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 3px 15px #1720330b;
+      text-decoration: none;
+      color: #172033;
+      transition: .2s;
+    }
+
+    .category:hover {
+      transform: translateY(-4px);
+      color: #0788bc;
+    }
+
+    .category span {
+      display: block;
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
+
+    .news {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 20px;
+    }
+
+    .news-card {
+      background: white;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 3px 15px #1720330b;
+    }
+
+    .news-card .tag {
+      display: inline-block;
+      background: #e3f5ff;
+      color: #087da9;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin-bottom: 12px;
+    }
+
+    .news-card h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .news-card p {
+      font-size: 13px;
+      color: #68758a;
+    }
+
+    .empty {
+      background: white;
+      padding: 30px;
+      text-align: center;
+      border-radius: 14px;
+      color: #68758a;
+      grid-column: 1 / -1;
+    }
+
+    footer {
+      background: #101d35;
+      color: #b8c6d9;
+      text-align: center;
+      padding: 30px 15px;
+      margin-top: 60px;
+      font-size: 13px;
+    }
+
+    @media(max-width:600px) {
+      .hero h1 {
+        font-size: 24px;
+      }
+
+      nav {
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="top">
+      <div>
+        <div class="logo">دانش‌نما</div>
+        <div class="tagline">رسانه هوشمند علم، فناوری و آینده</div>
+      </div>
+      <div>🔎 جست‌وجوی دانش</div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#">صفحه اصلی</a>
+    <a href="#ai">هوش مصنوعی</a>
+    <a href="#computer">کامپیوتر</a>
+    <a href="#technology">فناوری</a>
+    <a href="#science">علم و دانش</a>
+    <a href="#space">فضا و نجوم</a>
+  </nav>
+
+  <section class="hero">
+    <h1>به دنیای دانش خوش آمدید</h1>
+    <p>
+      تازه‌ترین اخبار، دستاوردها و کشفیات جهان علم و فناوری
+      را در دانش‌نما دنبال کنید.
+    </p>
+  </section>
+
+  <main class="container">
+
+    <h2 class="section-title">دسته‌بندی موضوعات</h2>
+
+    <section class="categories">
+
+      <a class="category" id="ai" href="#latest">
+        <span>🤖</span>
+        هوش مصنوعی
+      </a>
+
+      <a class="category" id="computer" href="#latest">
+        <span>💻</span>
+        کامپیوتر و نرم‌افزار
+      </a>
+
+      <a class="category" id="technology" href="#latest">
+        <span>⚙️</span>
+        فناوری
+      </a>
+
+      <a class="category" id="science" href="#latest">
+        <span>🔬</span>
+        علم و دانش
+      </a>
+
+      <a class="category" id="space" href="#latest">
+        <span>🌌</span>
+        فضا و نجوم
+      </a>
+
+      <a class="category" href="#latest">
+        <span>📚</span>
+        آموزش و راهنما
+      </a>
+
+    </section>
+
+    <section id="latest" style="margin-top:45px">
+      <h2 class="section-title">آخرین مطالب</h2>
+
+      <div class="news">
+        <div class="empty">
+          <div style="font-size:35px">📰</div>
+          <h3>اتاق خبر دانش‌نما در حال آماده‌سازی است</h3>
+          <p>
+            به‌زودی نخستین مطالب علمی و فناوری در این بخش منتشر خواهند شد.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="logo">دانش‌نما</div>
+    <p>دانایی، قدرت ساختن آینده است.</p>
+    <p>© 2026 Danesh-Nama - All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
