@@ -4,48 +4,149 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>هوش مصنوعی | دانش‌نما</title>
+<title>اخبار هوش مصنوعی | دانش‌نما</title>
 <style>
-body {
-  margin: 0;
-  font-family: Tahoma, sans-serif;
-  background: #f4f7fb;
-  color: #17243a;
-  line-height: 2;
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Tahoma,Arial,sans-serif;
+  background:#f3f6fa;
+  color:#263548;
+  line-height:2;
 }
-header {
-  background: #102b50;
-  color: white;
-  padding: 25px 15px;
-  text-align: center;
+header{
+  background:#102b46;
+  color:white;
+  padding:22px 16px;
 }
-main {
-  max-width: 850px;
-  margin: 30px auto;
-  padding: 20px;
+.container{max-width:950px;margin:auto}
+.logo{font-size:28px;font-weight:bold}
+header p{margin:0;color:#c8d8e8}
+nav{
+  background:#183d5e;
+  padding:12px 16px;
 }
-article {
-  background: white;
-  padding: 20px;
-  margin: 15px 0;
-  border-radius: 12px;
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:14px;
+  font-size:13px;
 }
-a { color: #1765a8; }
+main{max-width:950px;margin:auto;padding:25px 16px}
+h1{color:#102b46;font-size:26px}
+.intro{color:#69788a}
+.news-card{
+  background:white;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 3px 15px #0000000c;
+  margin-top:25px;
+}
+.news-card img{
+  width:100%;
+  display:block;
+  max-height:350px;
+  object-fit:cover;
+}
+.news-content{padding:22px}
+.category{
+  color:#17629a;
+  background:#e6f1fa;
+  padding:4px 12px;
+  border-radius:20px;
+  font-size:12px;
+}
+.news-content h2{
+  color:#102b46;
+  font-size:21px;
+  line-height:1.9;
+}
+.meta{font-size:12px;color:#8793a1}
+.summary{color:#536174}
+.read-more{
+  display:inline-block;
+  background:#176fae;
+  color:white;
+  padding:8px 18px;
+  border-radius:7px;
+  text-decoration:none;
+}
+footer{
+  text-align:center;
+  padding:25px;
+  color:#788596;
+  font-size:13px;
+}
+@media(max-width:600px){
+  h1{font-size:23px}
+  .news-content{padding:17px}
+  .news-content h2{font-size:19px}
+}
 </style>
 </head>
 <body>
+
 <header>
-  <h1>دانش‌نما</h1>
-  <p>رسانه علم و فناوری</p>
+  <div class="container">
+    <div class="logo">دانش‌نما</div>
+    <p>نگاهی تازه به دنیای علم و فناوری</p>
+  </div>
 </header>
+
+<nav>
+  <div class="container">
+    <a href="index.html">صفحه اصلی</a>
+    <a href="technology.html">فناوری</a>
+    <a href="ai.html">هوش مصنوعی</a>
+    <a href="aerospace.html">هوافضا</a>
+    <a href="astronomy.html">نجوم</a>
+    <a href="digital.html">دیجیتال</a>
+    <a href="science.html">علوم</a>
+  </div>
+</nav>
+
 <main>
-  <h2>هوش مصنوعی</h2>
-  <p>تازه‌ترین اخبار، پژوهش‌ها و دستاوردهای هوش مصنوعی در جهان.</p>
-  <article>
-    <h3>به‌زودی در دانش‌نما</h3>
-    <p>اخبار و گزارش‌های معتبر هوش مصنوعی در این بخش منتشر خواهند شد.</p>
+  <h1>اخبار هوش مصنوعی</h1>
+  <p class="intro">
+    تازه‌ترین اخبار، پژوهش‌ها و دستاوردهای هوش مصنوعی
+    از سراسر جهان.
+  </p>
+
+  <article class="news-card">
+    <img
+      src="https://placehold.co/900x500/102b46/ffffff?text=AI+%26+Healthcare"
+      alt="هوش مصنوعی و سلامت"
+    >
+
+    <div class="news-content">
+      <span class="category">هوش مصنوعی</span>
+
+      <h2>
+        همکاری جهانی برای توسعه مسئولانه هوش مصنوعی در حوزه سلامت
+      </h2>
+
+      <div class="meta">
+        ۱۶ آذر ۱۴۰۵ | منبع: سازمان جهانی بهداشت
+      </div>
+
+      <p class="summary">
+        بیش از ۷۰۰ شرکت‌کننده از ۴۱ کشور در نشستی
+        بین‌المللی گرد هم آمدند تا درباره استفاده ایمن،
+        مسئولانه و عادلانه از هوش مصنوعی در نظام‌های سلامت
+        همکاری کنند.
+      </p>
+
+      <a class="read-more" href="ai-health-initiative.html">
+        مطالعه کامل خبر ←
+      </a>
+    </div>
   </article>
-  <p><a href="index.html">بازگشت به صفحه اصلی دانش‌نما</a></p>
+
 </main>
+
+<footer>
+  © دانش‌نما | رسانه علم و فناوری
+</footer>
+
 </body>
 </html>
